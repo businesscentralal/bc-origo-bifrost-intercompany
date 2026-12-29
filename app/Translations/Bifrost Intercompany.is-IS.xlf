@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="is-IS" original="Bifrost Intercompany">
+    <body>
+      <group id="body">
+        <trans-unit id="Codeunit 3432487494 - NamedType 4091658445" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No message types are available yet.</source>
+          <target>Engar skilaboðagerðir eru í boði ennþá.</target>
+          <note from="Developer" annotates="general" priority="2">is-IS=Engar skilaboðagerðir eru í boði ennþá.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Intercompany App Status ori - NamedType NoMessageTypesNoteLbl</note>
+        </trans-unit>
+        <trans-unit id="PermissionSet 3887477907 - Property 2879900210" maxwidth="30" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Bifrost Intercompany</source>
+          <target>Bifröst MF-viðskipti</target>
+          <note from="Developer" annotates="general" priority="2">is-IS=Bifröst MF-viðskipti</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PermissionSet BIFROST IC ori - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PermissionSet 2211666318 - Property 2879900210" maxwidth="30" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Bifrost Intercompany Full</source>
+          <target>Bifröst MF-viðskipti (fullt)</target>
+          <note from="Developer" annotates="general" priority="2">is-IS=Bifröst MF-viðskipti (fullt)</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PermissionSet BIFROST ICFull ori - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PermissionSet 2313328525 - Property 2879900210" maxwidth="30" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Bifrost Intercompany Read</source>
+          <target>Bifröst MF-viðskipti (lestur)</target>
+          <note from="Developer" annotates="general" priority="2">is-IS=Bifröst MF-viðskipti (lestur)</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PermissionSet BIFROST ICRead ori - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>
